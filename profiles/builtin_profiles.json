@@ -1,0 +1,153 @@
+[
+  {
+    "id": "generic_top",
+    "label": "Generic Top",
+    "character_type": "Any",
+    "category": "Top",
+    "allowed_groups": [
+      "Spine",
+      "Spine1",
+      "Spine2",
+      "Neck",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "generic_bottom_pants",
+    "label": "Generic Bottom - Pants",
+    "character_type": "Any",
+    "category": "Pants",
+    "allowed_groups": [
+      "Hips",
+      "Spine",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "RightToeBase"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "generic_skirt",
+    "label": "Generic Bottom - Skirt",
+    "character_type": "Any",
+    "category": "Skirt",
+    "allowed_groups": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "LeftUpLeg",
+      "LeftLeg",
+      "RightUpLeg",
+      "RightLeg"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "generic_full_body",
+    "label": "Generic Full Body",
+    "character_type": "Any",
+    "category": "Full",
+    "allowed_groups": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Spine2",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "RightToeBase"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "generic_outer",
+    "label": "Generic Outer",
+    "character_type": "Any",
+    "category": "Outer",
+    "allowed_groups": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Spine2",
+      "Neck",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "generic_shoes",
+    "label": "Generic Shoes",
+    "character_type": "Any",
+    "category": "Shoes",
+    "allowed_groups": [
+      "LeftFoot",
+      "LeftToeBase",
+      "RightFoot",
+      "RightToeBase"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "generic_socks",
+    "label": "Generic Socks",
+    "character_type": "Any",
+    "category": "Socks",
+    "allowed_groups": [
+      "LeftLeg",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightLeg",
+      "RightFoot",
+      "RightToeBase"
+    ],
+    "source": "builtin"
+  },
+  {
+    "id": "generic_scarf",
+    "label": "Generic Scarf",
+    "character_type": "Any",
+    "category": "Scarf",
+    "allowed_groups": [
+      "Spine2",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "RightShoulder"
+    ],
+    "source": "builtin"
+  }
+]
