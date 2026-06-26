@@ -1,6 +1,6 @@
 bl_info = {
     "name": "inZOI Weight Profiles",
-    "author": "Tresdtres + Codex",
+    "author": "Tresdtres",
     "version": (0, 1, 0),
     "blender": (4, 2, 0),
     "location": "3D View > N Panel > inZOI Profiles",
